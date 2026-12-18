@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cancellazione account — Nextmatch</title>
+  <meta name="description" content="Come eliminare l&#x27;account Nextmatch e i dati associati.">
+  <link rel="canonical" href="https://peronc.github.io/nextmatch-site/account-deletion/index.html">
+  <meta property="og:title" content="Cancellazione account — Nextmatch">
+  <meta property="og:description" content="Come eliminare l&#x27;account Nextmatch e i dati associati.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://peronc.github.io/nextmatch-site/account-deletion/index.html">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../"><img src="../assets/img/multisport-icon.png" alt="">Nextmatch</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../">Home</a>
+      <a href="../racket/">Racket</a>
+      <a href="../multisport/">Multisport</a>
+      <a href="../support/">Supporto</a>
+      <a class="lang-switch" href="../en/account-deletion/" title="English version">EN</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="legal-layout"><div class="wrap"><article class="legal-card"><h1>Cancellazione dell'account — Nextmatch</h1>
+<p><strong>Titolare:</strong> Ramyra Labs — <code>ramyra.app@gmail.com</code></p>
+<p>Puoi eliminare il tuo account Nextmatch / Nextmatch Racket e i dati associati in
+qualsiasi momento.</p>
+<h2>Metodo 1 — Dall'app (consigliato)</h2>
+<ol>
+<li>Accedi all'app.</li>
+<li>Apri <strong>Impostazioni</strong> (tab in basso) e scorri fino alla sezione account.</li>
+<li>Tocca <strong>Elimina account</strong>.</li>
+<li>Digita la parola di conferma (<code>ELIMINA</code> / <code>DELETE</code>) e conferma.</li>
+<li>Puoi anche spuntare <strong>Elimina anche i dati locali da questo dispositivo</strong>.</li>
+</ol>
+<h2>Metodo 2 — Dal sito / email</h2>
+<p>Se non riesci ad accedere, scrivi a <strong>ramyra.app@gmail.com</strong> dall'indirizzo email
+registrato (oggetto consigliato: <code>Cancellazione account Nextmatch</code>). Ti
+risponderemo entro 30 giorni per confermare l'identità e completare la richiesta.</p>
+<h2>Cosa viene eliminato o anonimizzato</h2>
+<ul>
+<li><strong>Account Firebase Auth:</strong> eliminato.</li>
+<li><strong>Profilo pubblico:</strong> anonimizzato (<code>anonimizzato=true</code>); rimossi nome, foto, sport, token e dati personali residui.</li>
+<li><strong>Dati privati:</strong> <code>usersPrivate</code> (email, telefono, data di nascita, sesso, hash email/telefono, codice invito, lingua), <code>usersPIIEncrypted</code>, token notifiche.</li>
+<li><strong>Foto profilo:</strong> rimosse da Firebase Storage.</li>
+<li><strong>Rubrica:</strong> rimossi <code>userContacts</code>, <code>userContactsPrivate</code> (backup cifrato) e i dati locali opzionali.</li>
+<li><strong>Referral:</strong> rimossi il codice invito personale e i referral collegati.</li>
+<li><strong>Attrezzatura:</strong> rimossa <code>users/{uid}/gear</code>.</li>
+<li><strong>Partite:</strong> come partecipante/organizzatore il tuo UID viene sostituito con un identificativo anonimo e rimosso da <code>participantUids</code>; i dati restano in forma anonima per lo storico degli altri partecipanti.</li>
+<li><strong>Dati Premium/usage/Founder:</strong> rimossi con l'account (entitlements, usage, eventi di utilizzo, interesse Premium, dati di crescita) secondo la procedura tecnica prevista.</li>
+<li><strong>Dati locali:</strong> bozze e cache locali possono essere eliminate con l'opzione dedicata o disinstallando l'app.</li>
+</ul>
+<h2>Conservazione e tempi</h2>
+<p>La richiesta viene eseguita immediatamente lato applicazione (con retry in caso
+di errore di rete). Eventuali backup tecnici possono essere conservati fino a
+18 mesi e poi eliminati. Alcuni dati anonimi aggregati (statistiche) possono
+restare senza possibilità di identificarti.</p>
+<p>Per esercitare gli altri diritti (accesso, rettifica, portabilità, opposizione)
+scrivi a <strong>ramyra.app@gmail.com</strong>.</p></article></div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>Nextmatch</strong>
+      <p>© 2026 Ramyra Labs · Nextmatch · <a href="mailto:ramyra.app@gmail.com">ramyra.app@gmail.com</a></p>
+    </div>
+    <div class="footer-links">
+      <a href="../privacy/">Privacy</a>
+      <a href="../terms/">Termini</a>
+      <a href="./">Cancellazione account</a>
+      <a href="../support/">Supporto</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

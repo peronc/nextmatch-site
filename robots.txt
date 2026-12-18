@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peronc.github.io/nextmatch-site/sitemap.xml

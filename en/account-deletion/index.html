@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Account deletion — Nextmatch</title>
+  <meta name="description" content="How to delete your Nextmatch account and associated data.">
+  <link rel="canonical" href="https://peronc.github.io/nextmatch-site/en/account-deletion/index.html">
+  <meta property="og:title" content="Account deletion — Nextmatch">
+  <meta property="og:description" content="How to delete your Nextmatch account and associated data.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://peronc.github.io/nextmatch-site/en/account-deletion/index.html">
+  <link rel="icon" type="image/png" href="../../favicon.png">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../"><img src="../../assets/img/multisport-icon.png" alt="">Nextmatch</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../">Home</a>
+      <a href="../racket/">Racket</a>
+      <a href="../multisport/">Multisport</a>
+      <a href="../support/">Support</a>
+      <a class="lang-switch" href="../../account-deletion/" title="Versione italiana">IT</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="legal-layout"><div class="wrap"><article class="legal-card"><h1>Account deletion — Nextmatch</h1>
+<p><strong>Controller:</strong> Ramyra Labs — <code>ramyra.app@gmail.com</code></p>
+<p>You can delete your Nextmatch / Nextmatch Racket account and associated data at
+any time.</p>
+<h2>Method 1 — In the app (recommended)</h2>
+<ol>
+<li>Sign in to the app.</li>
+<li>Open <strong>Settings</strong> (bottom tab) and scroll to the account section.</li>
+<li>Tap <strong>Delete account</strong>.</li>
+<li>Type the confirmation word (<code>DELETE</code> / <code>ELIMINA</code>) and confirm.</li>
+<li>You can also tick <strong>Also delete local data from this device</strong>.</li>
+</ol>
+<h2>Method 2 — Website / email</h2>
+<p>If you cannot sign in, write to <strong>ramyra.app@gmail.com</strong> from your registered
+email address (suggested subject: <code>Nextmatch account deletion</code>). We will reply
+within 30 days to confirm your identity and complete the request.</p>
+<h2>What is deleted or anonymised</h2>
+<ul>
+<li><strong>Firebase Auth account:</strong> deleted.</li>
+<li><strong>Public profile:</strong> anonymised (<code>anonimizzato=true</code>); name, photo, sports, tokens and residual personal data removed.</li>
+<li><strong>Private data:</strong> <code>usersPrivate</code> (email, phone, date of birth, gender, email/phone hashes, invite code, language), <code>usersPIIEncrypted</code>, notification tokens.</li>
+<li><strong>Profile photo:</strong> removed from Firebase Storage.</li>
+<li><strong>Contacts:</strong> <code>userContacts</code>, <code>userContactsPrivate</code> (encrypted backup) and optional local data removed.</li>
+<li><strong>Referral:</strong> personal invite code and linked referrals removed.</li>
+<li><strong>Gear:</strong> <code>users/{uid}/gear</code> removed.</li>
+<li><strong>Matches:</strong> as participant/organiser your UID is replaced with an anonymous ID and removed from <code>participantUids</code>; data remains anonymised for other participants' history.</li>
+<li><strong>Premium/usage/Founder data:</strong> removed with the account (entitlements, usage, usage events, Premium interest, growth data) according to the technical procedure.</li>
+<li><strong>Local data:</strong> drafts and local cache can be removed with the dedicated option or by uninstalling the app.</li>
+</ul>
+<h2>Retention and timing</h2>
+<p>The in-app request runs immediately (with retry on network errors).
+Technical backups may be kept for up to 18 months and then deleted. Aggregated
+anonymous statistics may remain in a form that cannot identify you.</p>
+<p>To exercise other rights (access, rectification, portability, objection) write to
+<strong>ramyra.app@gmail.com</strong>.</p></article></div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>Nextmatch</strong>
+      <p>© 2026 Ramyra Labs · Nextmatch · <a href="mailto:ramyra.app@gmail.com">ramyra.app@gmail.com</a></p>
+    </div>
+    <div class="footer-links">
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="../terms/">Terms</a>
+      <a href="./">Account deletion</a>
+      <a href="../support/">Support</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
