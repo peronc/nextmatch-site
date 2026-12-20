@@ -17,9 +17,14 @@ Privacy Policy, Termini di servizio e pagina di cancellazione account (IT/EN).
 ├─ terms/index.html               # Termini di servizio IT
 ├─ account-deletion/index.html    # Cancellazione account IT
 ├─ support/index.html             # Supporto + FAQ IT
+├─ invite/index.html              # landing invito multisport (?code=)
+├─ racket/invite/index.html       # landing invito Racket (?code=)
+├─ team/invite/index.html         # landing invito Teams (?code=)
+├─ endurance/invite/index.html    # landing invito Endurance (?code=)
 ├─ en/                            # versioni inglesi delle stesse pagine
 ├─ assets/css/style.css           # stile unico, nessuna risorsa esterna
 ├─ assets/img/                    # icone e feature graphic copiate da store/common/branding
+├─ assets/js/invite.js            # logica landing invito (unico JS del sito)
 ├─ .github/workflows/pages.yml    # deploy GitHub Pages su push main
 ├─ .nojekyll
 ├─ tools/check_links.py          # controllo link/asset interni
@@ -32,6 +37,21 @@ Privacy Policy, Termini di servizio e pagina di cancellazione account (IT/EN).
   `/home/carlo/flutterapps/nextmatch/store/legal/` (da far validare legalmente).
 - Le pagine sono statiche e usano link relativi: funzionano sia su
   `https://peronc.github.io/nextmatch-site/` sia su un futuro dominio custom.
+
+## Landing di invito
+
+L'app condivide i codici invito come link a `…/[racket/|team/|endurance/]invite/?code=XXXX`.
+La pagina (IT/EN in base alla lingua del browser, `?lang=` per forzarla):
+
+- mostra il codice con il pulsante **Copia codice**;
+- **Apri nell'app** apre il deep link `<applicationId>://invite?code=XXXX`
+  (Android: `intent://` con `package` del flavor; se l'app manca torna sulla
+  pagina con `#app-missing`);
+- le pagine sono `noindex` e non compaiono in `sitemap.xml`.
+
+Flavor, applicationId e URL degli store (`play`/`appStore`, oggi `null`) sono in
+`assets/js/invite.js`: valorizzare gli store alla pubblicazione delle app.
+Le pagine invito condividono lo stesso markup: modificarle insieme.
 
 ## Anteprima locale
 

@@ -110,6 +110,17 @@ main { min-height: 60vh; }
 .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin: 10px 0; }
 .faq summary { cursor: pointer; font-weight: 700; }
 .faq details p { margin: 10px 0 0; color: var(--muted); }
+[hidden] { display: none !important; }
+button.btn { font-family: inherit; line-height: inherit; cursor: pointer; }
+.btn-outline { background: var(--surface); border-color: var(--line); color: var(--dark); }
+.btn-outline:hover { background: #f1f5fa; text-decoration: none; }
+.invite-card { max-width: 640px; display: flex; flex-direction: column; gap: 14px; }
+.invite-card .btn-row { margin-top: 4px; }
+.invite-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: clamp(1.8rem, 7vw, 2.6rem); font-weight: 800; letter-spacing: .14em; color: var(--dark); background: #f3f7fc; border: 1px dashed #b9c9dc; border-radius: 14px; padding: 12px 18px; text-align: center; user-select: all; overflow-wrap: anywhere; }
+.invite-steps-title { font-size: 1.1rem; margin: 10px 0 0; }
+.invite-steps { margin: 0; padding-left: 1.25em; color: var(--muted); }
+.invite-steps li { margin: .35em 0; }
+.invite-note { margin: 0; color: var(--muted); font-size: .92rem; }
 @media (max-width: 860px) {
   .hero { padding: 52px 0 46px; }
   .hero-grid { grid-template-columns: 1fr; gap: 26px; }
